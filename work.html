@@ -32,21 +32,26 @@ h1,h2,h3,p{margin:0}
 [hidden]{display:none !important}
 html,body{overflow-x:clip}
 .nav-mob{display:none}
+.hdr-space{display:none}
 @media (max-width: 720px){
-/* header: logo left, menu button right, one row */
-header{flex-wrap:nowrap !important;padding:14px 20px !important;z-index:40}
+/* header: pinned to the top, logo left, menu button right */
+html{scroll-padding-top:84px}
+.hdr-space{display:block;height:74px}
+header{position:fixed !important;top:0;left:0;right:0;z-index:1000 !important;max-width:none !important;margin:0 !important;flex-wrap:nowrap !important;padding:14px 20px !important;background:rgba(251,250,247,.9);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(230,228,236,.9);-webkit-transform:translateZ(0);transform:translateZ(0)}
 header nav.nav-desk{display:none !important}
 header > a svg{width:36px;height:36px}
 header > a span{font-size:21px !important}
-.nav-mob{display:block}
-.nav-mob summary{list-style:none;cursor:pointer;width:46px;height:46px;box-sizing:border-box;border-radius:14px;border:1.5px solid #DCDAE3;background:#FFFFFF;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.nav-mob{display:block;flex:0 0 auto}
+.nav-mob summary{list-style:none;cursor:pointer;position:relative;display:block;width:46px;height:46px;box-sizing:border-box;border-radius:14px;border:1.5px solid #DCDAE3;background:#FFFFFF;-webkit-tap-highlight-color:transparent}
 .nav-mob summary::-webkit-details-marker{display:none}
-.nav-mob .bar{display:block;width:18px;height:2px;border-radius:2px;background:#1D1C22;transition:transform .2s ease,opacity .2s ease}
-.nav-mob[open] .bar:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-mob summary::marker{content:""}
+.nav-mob .bar{position:absolute;left:12.5px;width:18px;height:2px;border-radius:2px;background:#1D1C22;transition:transform .2s ease,opacity .2s ease}
+.nav-mob .bar:nth-child(1){top:15px}.nav-mob .bar:nth-child(2){top:21px}.nav-mob .bar:nth-child(3){top:27px}
+.nav-mob[open] .bar:nth-child(1){transform:translateY(6px) rotate(45deg)}
 .nav-mob[open] .bar:nth-child(2){opacity:0}
-.nav-mob[open] .bar:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.nav-panel{position:absolute;left:12px;right:12px;top:calc(100% - 2px);z-index:50;background:#FFFFFF;border:1px solid #E6E4EC;border-radius:20px;box-shadow:0 24px 60px rgba(29,28,34,.16);padding:10px;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif}
-.nav-panel a{padding:14px 16px;font-size:18px;font-weight:500;color:#1D1C22;text-decoration:none;border-radius:12px}
+.nav-mob[open] .bar:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.nav-panel{position:absolute;left:12px;right:12px;top:calc(100% + 8px);z-index:1001;background:#FFFFFF;border:1px solid #E6E4EC;border-radius:20px;box-shadow:0 24px 60px rgba(29,28,34,.16);padding:10px;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif}
+.nav-panel a{display:block;padding:14px 16px;font-size:18px;font-weight:500;color:#1D1C22;text-decoration:none;border-radius:12px}
 .nav-panel a[aria-current]{color:#5146E5;background:#F0EFFD;font-weight:600}
 .nav-panel a.nav-cta{margin-top:6px;background:#5146E5;color:#FFFFFF;text-align:center;border-radius:999px;font-weight:600}
 
@@ -114,6 +119,7 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 <div style="position: absolute; inset: 0; background-image: radial-gradient(#1D1C22 1.2px, transparent 1.6px); background-size: 26px 26px; opacity: 0.09"></div>
 <div class="dotlight" style="position: absolute; inset: 0; background-image: radial-gradient(#5146E5 1.7px, transparent 2.1px); background-size: 26px 26px"></div>
 </div>
+<div class="hdr-space" aria-hidden="true"></div>
 <header style="position: relative; max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-family: Inter, system-ui, sans-serif; color: #1D1C22">
 <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 12px; color: #1D1C22">
 <svg width="44" height="44" viewBox="0 0 50 50" aria-hidden="true" style="display: block; flex: 0 0 auto"><rect x="2.5" y="2.5" width="45" height="45" rx="13" fill="none" stroke="#1D1C22" stroke-width="3.5"/><g transform="translate(25 25) scale(1.22) translate(-20 -19.75)"><g stroke="#1D1C22" stroke-width="3" stroke-linecap="round"><path d="M20 9 V13"/><path d="M12.5 11.5 L15 14.5"/><path d="M27.5 11.5 L25 14.5"/></g><circle cx="20" cy="24" r="6.5" fill="#5146E5"/></g></svg>
