@@ -31,16 +31,74 @@ h1,h2,h3,p{margin:0}
 
 [hidden]{display:none !important}
 html,body{overflow-x:clip}
+.nav-mob{display:none}
 @media (max-width: 720px){
-[style*="font-size: 92px"],[style*="font-size: 88px"],[style*="font-size: 84px"],[style*="font-size: 80px"]{font-size:46px !important}
-[style*="font-size: 76px"],[style*="font-size: 64px"],[style*="font-size: 58px"],[style*="font-size: 56px"],[style*="font-size: 52px"]{font-size:36px !important}
-[style*="font-size: 44px"]{font-size:32px !important}
+/* header: logo left, menu button right, one row */
+header{flex-wrap:nowrap !important;padding:14px 20px !important;z-index:40}
+header nav.nav-desk{display:none !important}
+header > a svg{width:36px;height:36px}
+header > a span{font-size:21px !important}
+.nav-mob{display:block}
+.nav-mob summary{list-style:none;cursor:pointer;width:46px;height:46px;box-sizing:border-box;border-radius:14px;border:1.5px solid #DCDAE3;background:#FFFFFF;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.nav-mob summary::-webkit-details-marker{display:none}
+.nav-mob .bar{display:block;width:18px;height:2px;border-radius:2px;background:#1D1C22;transition:transform .2s ease,opacity .2s ease}
+.nav-mob[open] .bar:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-mob[open] .bar:nth-child(2){opacity:0}
+.nav-mob[open] .bar:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-panel{position:absolute;left:12px;right:12px;top:calc(100% - 2px);z-index:50;background:#FFFFFF;border:1px solid #E6E4EC;border-radius:20px;box-shadow:0 24px 60px rgba(29,28,34,.16);padding:10px;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif}
+.nav-panel a{padding:14px 16px;font-size:18px;font-weight:500;color:#1D1C22;text-decoration:none;border-radius:12px}
+.nav-panel a[aria-current]{color:#5146E5;background:#F0EFFD;font-weight:600}
+.nav-panel a.nav-cta{margin-top:6px;background:#5146E5;color:#FFFFFF;text-align:center;border-radius:999px;font-weight:600}
+
+/* quieter backgrounds behind text */
+.dotlight{display:none}
+[style*="background-size: 26px 26px"]{opacity:.045 !important}
+.slow{display:none}
+[style*="filter: blur(90px)"]{opacity:.13 !important}
+
+/* headline sizes */
+[style*="font-size: 92px"],[style*="font-size: 88px"],[style*="font-size: 84px"],[style*="font-size: 80px"]{font-size:44px !important;line-height:1.06 !important}
+[style*="font-size: 76px"],[style*="font-size: 64px"],[style*="font-size: 58px"],[style*="font-size: 56px"],[style*="font-size: 52px"]{font-size:34px !important;line-height:1.1 !important}
+[style*="font-size: 48px"],[style*="font-size: 44px"]{font-size:30px !important;line-height:1.12 !important}
+[style*="font-size: 40px"],[style*="font-size: 38px"]{font-size:28px !important;line-height:1.15 !important}
+[style*="font-size: 30px"],[style*="font-size: 28px"]{font-size:24px !important}
+/* body copy: comfortable phone sizes */
+[style*="font-size: 25px"],[style*="font-size: 24px"]{font-size:20px !important;line-height:1.5 !important}
+[style*="font-size: 22px"]{font-size:19px !important;line-height:1.55 !important}
+[style*="font-size: 21px"],[style*="font-size: 20px"]{font-size:18px !important;line-height:1.55 !important}
+[style*="font-size: 19px"]{font-size:17px !important;line-height:1.6 !important}
+[style*="font-size: 15px"]{font-size:16px !important}
+[style*="font-size: 14px"]{font-size:15px !important}
+[style*="font-size: 13px"]{font-size:14px !important}
+[style*="font-size: 12px"]{font-size:13px !important}
+p{line-height:1.6}
+
+/* spacing */
 [style*="padding: 128px 32px"]{padding:72px 20px !important}
-[style*="padding: 120px 32px"],[style*="padding: 112px 32px"]{padding:64px 20px !important}
+[style*="padding: 112px 32px"],[style*="padding: 96px 32px"]{padding:64px 20px !important}
+[style*="padding: 88px 32px 112px"]{padding:48px 20px 72px !important}
+[style*="padding: 72px 32px 96px"]{padding:44px 20px 64px !important}
+[style*="padding: 0 32px 128px"]{padding:0 20px 80px !important}
+[style*="padding: 0 32px 112px"]{padding:0 20px 72px !important}
+[style*="padding: 0 32px 96px"]{padding:0 20px 64px !important}
+[style*="padding: 8px 0 112px"]{padding:8px 0 72px !important}
+[style*="padding: 18px 32px"]{padding:16px 20px !important}
 [style*="padding: 96px 64px"]{padding:48px 24px !important}
 [style*="padding: 72px 56px"]{padding:40px 24px !important}
 [style*="padding: 44px"],[style*="padding: 36px"],[style*="padding: 34px"]{padding:24px !important}
-header nav{gap:14px 18px !important}
+[style*="gap: 80px"],[style*="gap: 72px"],[style*="gap: 64px"]{gap:36px !important}
+[style*="gap: 56px"],[style*="gap: 48px"]{gap:32px !important}
+[style*="gap: 40px"]{gap:28px !important}
+
+/* hero mark: smaller and centered */
+[style*="max-width: 360px; aspect-ratio"]{max-width:200px !important;margin:0 auto}
+
+[style*="justify-content: space-between; gap: 16px; padding: 6px 0"]>span:last-child{white-space:nowrap;font-size:18px;flex:0 0 auto}
+[style*="justify-content: space-between; gap: 16px; padding: 6px 0"]>span:first-child{flex:1 1 0;min-width:0}
+/* stack step numbers and card labels */
+[style*="display: flex; gap: 28px; padding: 28px 0"]{flex-direction:column !important;gap:6px !important}
+[style*="display: flex; gap: 28px; padding: 28px 0"]>span[style*="flex: 0 0 52px"]{flex:none !important;font-size:16px !important;color:#5146E5 !important}
+[style*="box-shadow: 0 10px 24px rgba(16,12,60,0.25); display: flex"]{flex-direction:column !important;gap:2px !important;align-self:stretch !important}
 a[href^="mailto:"]{overflow-wrap:anywhere}
 [style*="display: grid"]>*,[style*="display: flex"]>*{min-width:0}
 }
@@ -61,13 +119,14 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 <svg width="44" height="44" viewBox="0 0 50 50" aria-hidden="true" style="display: block; flex: 0 0 auto"><rect x="2.5" y="2.5" width="45" height="45" rx="13" fill="none" stroke="#1D1C22" stroke-width="3.5"/><g transform="translate(25 25) scale(1.22) translate(-20 -19.75)"><g stroke="#1D1C22" stroke-width="3" stroke-linecap="round"><path d="M20 9 V13"/><path d="M12.5 11.5 L15 14.5"/><path d="M27.5 11.5 L25 14.5"/></g><circle cx="20" cy="24" r="6.5" fill="#5146E5"/></g></svg>
 <span style="font-family: Outfit, sans-serif; font-weight: 600; font-size: 26px; letter-spacing: -0.02em">Intuitive Designs</span>
 </a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 30px; font-size: 15px; font-weight: 500">
+<nav class="nav-desk" aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 30px; font-size: 15px; font-weight: 500">
 <a href="work.html" aria-current="page" style="text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; color: #5146E5; font-weight: 600">Work</a>
 <a href="process.html" style="text-decoration: none; color: #1D1C22">Process</a>
 <a href="services.html" style="text-decoration: none; color: #1D1C22">Services</a>
 <a href="about.html" style="text-decoration: none; color: #1D1C22">About</a>
 <a href="contact.html" style="text-decoration: none; background: #5146E5; color: #FFFFFF; padding: 12px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Let's talk</a>
 </nav>
+<details class="nav-mob"><summary aria-label="Open menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></summary><nav class="nav-panel" aria-label="Main"><a href="index.html">Home</a><a href="work.html" aria-current="page">Work</a><a href="process.html">Process</a><a href="services.html">Services</a><a href="about.html">About</a><a class="nav-cta" href="contact.html">Let's talk</a></nav></details>
 </header>
 <section style="position: relative; max-width: 1200px; margin: 0 auto; padding: 56px 32px 72px; display: flex; flex-direction: column; gap: 24px">
 <a href="work.html" style="align-self: flex-start; font-size: 15px; font-weight: 500; color: #5E5C66; text-decoration: none; padding: 8px 0">← All work</a>
@@ -173,5 +232,6 @@ a[href^="mailto:"]{overflow-wrap:anywhere}
 </div>
 </footer>
 </div>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-mob');if(d&&d.open&&(!d.contains(e.target)||e.target.closest('.nav-panel a')))d.open=false;});</script>
 </body>
 </html>
