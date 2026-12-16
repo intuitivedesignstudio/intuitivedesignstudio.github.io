@@ -3,241 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About Grant — Intuitive Designs</title>
+<title>About Grant | Mood Labs</title>
 <meta name="description" content="A teacher, coach and designer building brands that just make sense.">
 <link rel="canonical" href="https://intuitivedesignstudio.github.io/about.html">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-<meta name="theme-color" content="#1D1C22">
+<meta name="theme-color" content="#2433F5">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Intuitive Designs">
-<meta property="og:title" content="About Grant — Intuitive Designs">
+<meta property="og:site_name" content="Mood Labs">
+<meta property="og:title" content="About Grant | Mood Labs">
 <meta property="og:description" content="A teacher, coach and designer building brands that just make sense.">
 <meta property="og:url" content="https://intuitivedesignstudio.github.io/about.html">
 <meta property="og:image" content="https://intuitivedesignstudio.github.io/assets/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="#mood labs">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#FBFAF7}
-a{color:#1D1C22}a:hover{color:#5E5C66}
-h1,h2,h3,p{margin:0}
-@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(90px,50px) scale(1.12)}100%{transform:translate(-60px,90px) scale(.95)}}
-.drift{animation:drift 18s ease-in-out infinite alternate}.drift.d2{animation-duration:23s;animation-direction:alternate-reverse}
-@keyframes dl{0%{-webkit-mask-position:8% 12%;mask-position:8% 12%}100%{-webkit-mask-position:85% 80%;mask-position:85% 80%}}
-.dotlight{-webkit-mask-image:radial-gradient(circle,#000 0,transparent 68%);mask-image:radial-gradient(circle,#000 0,transparent 68%);-webkit-mask-size:560px 560px;mask-size:560px 560px;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;animation:dl 14s ease-in-out infinite alternate}
-@media (prefers-reduced-motion: reduce){.drift,.dotlight{animation:none}}
-
-[hidden]{display:none !important}
-html,body{overflow-x:clip}
-.nav-mob{display:none}
-.hdr-space{display:none}
-@media (max-width: 720px){
-/* header: pinned to the top, logo left, menu button right */
-html{scroll-padding-top:84px}
-.hdr-space{display:block;height:74px}
-header{position:fixed !important;top:0;left:0;right:0;z-index:1000 !important;max-width:none !important;margin:0 !important;flex-wrap:nowrap !important;padding:14px 20px !important;background:rgba(251,250,247,0);border-bottom:1px solid transparent;transition:background .25s ease,border-color .25s ease;-webkit-transform:translateZ(0);transform:translateZ(0)}
-header nav.nav-desk{display:none !important}
-header > a svg{width:36px;height:36px}
-header > a span{font-size:21px !important}
-.nav-mob{display:block;flex:0 0 auto}
-.nav-mob summary{list-style:none;cursor:pointer;position:relative;display:block;width:46px;height:46px;box-sizing:border-box;border-radius:14px;border:1.5px solid #DCDAE3;background:#FFFFFF;-webkit-tap-highlight-color:transparent}
-.nav-mob summary::-webkit-details-marker{display:none}
-.nav-mob summary::marker{content:""}
-.nav-mob .bar{position:absolute;left:12.5px;width:18px;height:2px;border-radius:2px;background:#1D1C22;transition:transform .2s ease,opacity .2s ease}
-.nav-mob .bar:nth-child(1){top:15px}.nav-mob .bar:nth-child(2){top:21px}.nav-mob .bar:nth-child(3){top:27px}
-.nav-mob[open] .bar:nth-child(1){transform:translateY(6px) rotate(45deg)}
-.nav-mob[open] .bar:nth-child(2){opacity:0}
-.nav-mob[open] .bar:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-.nav-panel{position:absolute;left:12px;right:12px;top:calc(100% + 8px);z-index:1001;background:#FFFFFF;border:1px solid #E6E4EC;border-radius:20px;box-shadow:0 24px 60px rgba(29,28,34,.16);padding:10px;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif}
-.nav-panel a{display:block;padding:14px 16px;font-size:18px;font-weight:500;color:#1D1C22;text-decoration:none;border-radius:12px}
-.nav-panel a[aria-current]{color:#5146E5;background:#F0EFFD;font-weight:600}
-.nav-panel a.nav-cta{margin-top:6px;background:#5146E5;color:#FFFFFF;text-align:center;border-radius:999px;font-weight:600}
-
-html.scrolled header{background:rgba(251,250,247,.92);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom-color:rgba(230,228,236,.9)}
-
-/* home hero: one left-aligned column that flows */
-#top{padding:28px 20px 56px !important;gap:28px !important}
-#top > div:first-child{gap:20px !important}
-#top > div:first-child > div:last-child{display:grid !important;grid-template-columns:1fr 1fr;gap:10px !important;margin-top:4px}
-#top > div:first-child > div:last-child a{text-align:center;white-space:nowrap;padding:15px 10px !important}
-#top > div:last-child{flex:1 1 100% !important;flex-direction:row !important;align-items:center !important;justify-content:flex-start !important;gap:16px !important;padding:14px 18px;background:rgba(255,255,255,.6);border:1px solid #E6E4EC;border-radius:22px}
-#top > div:last-child > div[aria-hidden]{width:76px !important;max-width:76px !important;flex:0 0 76px;margin:0}
-#top > div:last-child > p{font-size:18px !important;color:#45434D}
-
-/* quieter backgrounds behind text */
-.dotlight{display:none}
-[style*="background-size: 26px 26px"]{opacity:.045 !important}
-.slow{display:none}
-[style*="filter: blur(90px)"]{opacity:.13 !important}
-
-/* headline sizes */
-[style*="font-size: 92px"],[style*="font-size: 88px"],[style*="font-size: 84px"],[style*="font-size: 80px"]{font-size:44px !important;line-height:1.06 !important}
-[style*="font-size: 76px"],[style*="font-size: 64px"],[style*="font-size: 58px"],[style*="font-size: 56px"],[style*="font-size: 52px"]{font-size:34px !important;line-height:1.1 !important}
-[style*="font-size: 48px"],[style*="font-size: 44px"]{font-size:30px !important;line-height:1.12 !important}
-[style*="font-size: 40px"],[style*="font-size: 38px"]{font-size:28px !important;line-height:1.15 !important}
-[style*="font-size: 30px"],[style*="font-size: 28px"]{font-size:24px !important}
-/* body copy: comfortable phone sizes */
-[style*="font-size: 25px"],[style*="font-size: 24px"]{font-size:20px !important;line-height:1.5 !important}
-[style*="font-size: 22px"]{font-size:19px !important;line-height:1.55 !important}
-[style*="font-size: 21px"],[style*="font-size: 20px"]{font-size:18px !important;line-height:1.55 !important}
-[style*="font-size: 19px"]{font-size:17px !important;line-height:1.6 !important}
-[style*="font-size: 15px"]{font-size:16px !important}
-[style*="font-size: 14px"]{font-size:15px !important}
-[style*="font-size: 13px"]{font-size:14px !important}
-[style*="font-size: 12px"]{font-size:13px !important}
-p{line-height:1.6}
-
-/* spacing */
-[style*="padding: 128px 32px"]{padding:72px 20px !important}
-[style*="padding: 112px 32px"],[style*="padding: 96px 32px"]{padding:64px 20px !important}
-[style*="padding: 88px 32px 112px"]{padding:48px 20px 72px !important}
-[style*="padding: 72px 32px 96px"]{padding:44px 20px 64px !important}
-[style*="padding: 0 32px 128px"]{padding:0 20px 80px !important}
-[style*="padding: 0 32px 112px"]{padding:0 20px 72px !important}
-[style*="padding: 0 32px 96px"]{padding:0 20px 64px !important}
-[style*="padding: 8px 0 112px"]{padding:8px 0 72px !important}
-[style*="padding: 18px 32px"]{padding:16px 20px !important}
-[style*="padding: 96px 64px"]{padding:48px 24px !important}
-[style*="padding: 72px 56px"]{padding:40px 24px !important}
-[style*="padding: 44px"],[style*="padding: 36px"],[style*="padding: 34px"]{padding:24px !important}
-[style*="gap: 80px"],[style*="gap: 72px"],[style*="gap: 64px"]{gap:36px !important}
-[style*="gap: 56px"],[style*="gap: 48px"]{gap:32px !important}
-[style*="gap: 40px"]{gap:28px !important}
-
-
-[style*="justify-content: space-between; gap: 16px; padding: 6px 0"]>span:last-child{white-space:nowrap;font-size:18px;flex:0 0 auto}
-[style*="justify-content: space-between; gap: 16px; padding: 6px 0"]>span:first-child{flex:1 1 0;min-width:0}
-/* stack step numbers and card labels */
-[style*="display: flex; gap: 28px; padding: 28px 0"]{flex-direction:column !important;gap:6px !important}
-[style*="display: flex; gap: 28px; padding: 28px 0"]>span[style*="flex: 0 0 52px"]{flex:none !important;font-size:16px !important;color:#5146E5 !important}
-[style*="box-shadow: 0 10px 24px rgba(16,12,60,0.25); display: flex"]{flex-direction:column !important;gap:2px !important;align-self:stretch !important}
-a[href^="mailto:"]{overflow-wrap:anywhere}
-[style*="display: grid"]>*,[style*="display: flex"]>*{min-width:0}
-}
+body{margin:0;font-family:Archivo,Arial,sans-serif;background:#FFFFFF;color:#0E1440}
+[hidden]{display:none!important}
+a{color:#2433F5}a:hover{color:#0E1440}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #FF6A9C;outline-offset:3px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:9;background:#FFFFFF;padding:12px 18px}
+@media (max-width: 760px){.lg svg{width:172px!important;height:auto!important}.nv{order:3;flex:1 1 100%;margin:0!important;justify-content:space-between}}
 </style>
 </head>
 <body>
-<div style="background: #FBFAF7; color: #1D1C22; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
-<div style="position: relative; overflow: hidden">
-<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
-<div class="drift" style="position: absolute; width: 560px; height: 560px; right: -120px; top: -220px; border-radius: 50%; background: #5146E5; opacity: 0.2; filter: blur(90px)"></div>
-<div class="drift d2" style="position: absolute; width: 480px; height: 480px; left: -160px; top: 80px; border-radius: 50%; background: #5ED3F3; opacity: 0.2; filter: blur(90px)"></div>
-<div style="position: absolute; inset: 0; background-image: radial-gradient(#1D1C22 1.2px, transparent 1.6px); background-size: 26px 26px; opacity: 0.09"></div>
-<div class="dotlight" style="position: absolute; inset: 0; background-image: radial-gradient(#5146E5 1.7px, transparent 2.1px); background-size: 26px 26px"></div>
+<a class="skip" href="#main">Skip to content</a>
+<div style="overflow-x: clip">
+<header style="font-family: Archivo, Arial, sans-serif; background: #FFFFFF; padding: 18px max(5vw, 20px)"><div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<a href="./" aria-label="Mood Labs home" class="lg" style="display: flex; align-items: center; min-height: 44px"><svg role="img" aria-label="Mood Labs" width="214.0" height="23.9" viewBox="0 -736 6789 758" style="display: block; flex: none; "><polygon fill="#FF6A9C" points="148,0 312,0 452,-700 288,-700"/><polygon fill="#FF6A9C" points="430,0 594,0 734,-700 570,-700"/><polygon fill="#FF6A9C" points="30,-149 772,-149 800,-292 58,-292"/><polygon fill="#FF6A9C" points="82,-408 824,-408 852,-551 110,-551"/><g transform="translate(874 0)"><path fill="#2433F5" d="M63.0 0.0V-528.0H228.0L242.0 -441.0H251.0Q278.0 -477.0 313.0 -498.0Q348.0 -520.0 388.0 -530.0Q429.0 -540.0 469.0 -540.0Q544.0 -540.0 594.0 -515.0Q644.0 -490.0 669.0 -441.0H679.0Q705.0 -477.0 740.0 -498.0Q776.0 -520.0 816.0 -530.0Q857.0 -540.0 897.0 -540.0Q973.0 -540.0 1023.0 -515.0Q1073.0 -490.0 1098.0 -440.0Q1123.0 -390.0 1123.0 -315.0V0.0H918.0V-289.0Q918.0 -313.0 912.0 -332.0Q906.0 -352.0 894.0 -366.0Q881.0 -379.0 862.0 -386.0Q844.0 -393.0 820.0 -393.0Q785.0 -393.0 756.0 -378.0Q728.0 -362.0 712.0 -335.0Q698.2 -313.1 695.6 -286.0H695.0C695.0 -229.7 649.3 -184.0 593.0 -184.0C536.7 -184.0 491.0 -229.7 491.0 -286.0V-289.0Q491.0 -313.0 484.0 -332.0Q478.0 -352.0 466.0 -366.0Q453.0 -379.0 434.0 -386.0Q416.0 -393.0 392.0 -393.0Q357.0 -393.0 328.0 -378.0Q300.0 -362.0 284.0 -335.0Q267.0 -308.0 267.0 -273.0V0.0Z"/><path fill="#FF6A9C" d="M329.0 -150.0H856.0Q878.0 -150.0 878.0 -128.0C878.0 -57.0 750.2 0.0 592.5 0.0C434.8 0.0 307.0 -57.0 307.0 -128.0Q307.0 -150.0 329.0 -150.0Z"/></g><path fill="#2433F5" d="M2442 12Q2335 12 2254 -18Q2173 -49 2128 -110Q2083 -171 2083 -264Q2083 -357 2128 -418Q2173 -480 2254 -510Q2335 -540 2442 -540Q2549 -540 2630 -510Q2710 -480 2755 -418Q2800 -357 2800 -264Q2800 -171 2755 -110Q2710 -49 2630 -18Q2549 12 2442 12ZM2442 -121Q2492 -121 2525 -138Q2558 -156 2574 -186Q2589 -216 2589 -254V-274Q2589 -312 2574 -342Q2558 -372 2525 -390Q2492 -407 2442 -407Q2391 -407 2358 -390Q2326 -372 2310 -342Q2294 -312 2294 -274V-254Q2294 -216 2310 -186Q2326 -156 2358 -138Q2391 -121 2442 -121ZM3223 12Q3116 12 3035 -18Q2954 -49 2909 -110Q2864 -171 2864 -264Q2864 -357 2909 -418Q2954 -480 3035 -510Q3116 -540 3223 -540Q3330 -540 3410 -510Q3491 -480 3536 -418Q3581 -357 3581 -264Q3581 -171 3536 -110Q3491 -49 3410 -18Q3330 12 3223 12ZM3223 -121Q3273 -121 3306 -138Q3339 -156 3354 -186Q3370 -216 3370 -254V-274Q3370 -312 3354 -342Q3339 -372 3306 -390Q3273 -407 3223 -407Q3172 -407 3140 -390Q3107 -372 3091 -342Q3075 -312 3075 -274V-254Q3075 -216 3091 -186Q3107 -156 3140 -138Q3172 -121 3223 -121ZM3925 12Q3846 12 3782 -18Q3719 -47 3682 -108Q3645 -169 3645 -264Q3645 -359 3682 -420Q3719 -481 3782 -510Q3844 -540 3923 -540Q3955 -540 3990 -533Q4025 -526 4057 -510Q4089 -494 4111 -468H4119V-725H4323V0H4158L4142 -82H4133Q4093 -29 4039 -8Q3985 12 3925 12ZM3986 -135Q4032 -135 4062 -152Q4092 -168 4106 -196Q4120 -225 4120 -261V-267Q4120 -294 4112 -317Q4104 -340 4088 -356Q4071 -373 4046 -383Q4020 -393 3986 -393Q3941 -393 3912 -377Q3882 -361 3868 -334Q3853 -307 3853 -273V-255Q3853 -221 3868 -194Q3882 -166 3912 -150Q3941 -135 3986 -135Z"/><path fill="#2433F5" d="M4598 0V-724H4701V0ZM5037 12Q4992 12 4953 4Q4914 -3 4884 -20Q4854 -38 4838 -67Q4821 -96 4821 -138Q4821 -203 4857 -238Q4893 -274 4958 -290Q5022 -306 5108 -310Q5193 -313 5291 -313V-343Q5291 -386 5274 -411Q5257 -436 5219 -446Q5181 -456 5115 -456Q5061 -456 5024 -447Q4986 -438 4967 -422Q4948 -406 4948 -385V-368H4846Q4845 -372 4844 -376Q4844 -381 4844 -387Q4844 -434 4876 -468Q4907 -502 4970 -520Q5033 -539 5127 -539Q5215 -539 5274 -522Q5334 -505 5364 -466Q5395 -426 5395 -359V-110Q5395 -90 5402 -80Q5410 -71 5429 -71H5479V-3Q5465 2 5442 6Q5419 11 5396 11Q5356 11 5336 -1Q5315 -13 5307 -34Q5299 -54 5297 -79H5289Q5261 -50 5221 -30Q5181 -9 5134 2Q5086 12 5037 12ZM5058 -71Q5097 -71 5138 -80Q5179 -90 5214 -107Q5249 -124 5270 -148Q5291 -173 5291 -203V-242Q5169 -242 5088 -234Q5007 -227 4966 -206Q4926 -184 4926 -141Q4926 -113 4946 -98Q4965 -83 4996 -77Q5026 -71 5058 -71ZM5854 12Q5787 12 5734 -10Q5682 -33 5647 -84H5640L5630 0H5547V-724H5650V-454H5657Q5679 -482 5710 -500Q5741 -519 5780 -529Q5818 -539 5862 -539Q5942 -539 6000 -508Q6057 -477 6088 -416Q6119 -355 6119 -263Q6119 -172 6087 -110Q6055 -49 5996 -18Q5937 12 5854 12ZM5832 -76Q5886 -76 5926 -95Q5967 -114 5990 -154Q6012 -193 6012 -255V-272Q6012 -334 5990 -373Q5968 -412 5928 -431Q5889 -450 5835 -450Q5794 -450 5760 -439Q5726 -428 5701 -406Q5676 -385 5663 -350Q5650 -316 5650 -269V-257Q5650 -194 5673 -154Q5696 -115 5737 -96Q5778 -76 5832 -76ZM6480 12Q6422 12 6372 2Q6322 -7 6285 -26Q6248 -45 6227 -74Q6206 -104 6206 -145Q6206 -150 6206 -155Q6207 -160 6208 -164H6314Q6314 -162 6314 -158Q6313 -155 6313 -152Q6313 -119 6338 -100Q6363 -81 6402 -74Q6440 -67 6482 -67Q6526 -67 6564 -74Q6602 -80 6626 -96Q6649 -113 6649 -143Q6649 -176 6626 -192Q6603 -207 6558 -215Q6514 -223 6452 -232Q6401 -239 6360 -250Q6319 -261 6289 -278Q6259 -295 6244 -322Q6228 -348 6228 -387Q6228 -424 6244 -452Q6261 -481 6294 -500Q6326 -519 6375 -529Q6424 -539 6490 -539Q6548 -539 6594 -528Q6639 -518 6672 -498Q6704 -479 6722 -452Q6739 -424 6739 -391Q6739 -387 6739 -384Q6739 -381 6738 -376H6632V-380Q6632 -412 6612 -429Q6591 -446 6559 -453Q6527 -460 6489 -460Q6469 -460 6442 -458Q6415 -456 6390 -450Q6365 -443 6349 -430Q6333 -418 6333 -396Q6333 -369 6358 -354Q6383 -340 6424 -333Q6464 -326 6510 -319Q6559 -312 6604 -303Q6648 -294 6682 -278Q6715 -261 6734 -232Q6754 -204 6754 -156Q6754 -110 6736 -78Q6718 -46 6683 -26Q6648 -6 6597 3Q6546 12 6480 12Z"/></svg></a>
+<nav class="nv" aria-label="Main" style="margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 26px; font-size: 16px; font-weight: 600">
+<a href="work.html" style="display: inline-flex; align-items: center; min-height: 44px; color: #0E1440; text-decoration: none; text-decoration-color: #FF6A9C; text-decoration-thickness: 4px; text-underline-offset: 8px">Work</a>
+<a href="services.html" style="display: inline-flex; align-items: center; min-height: 44px; color: #0E1440; text-decoration: none; text-decoration-color: #FF6A9C; text-decoration-thickness: 4px; text-underline-offset: 8px">Services</a>
+<a href="process.html" style="display: inline-flex; align-items: center; min-height: 44px; color: #0E1440; text-decoration: none; text-decoration-color: #FF6A9C; text-decoration-thickness: 4px; text-underline-offset: 8px">Process</a>
+<a href="about.html" aria-current="page" style="display: inline-flex; align-items: center; min-height: 44px; color: #0E1440; text-decoration: underline; text-decoration-color: #FF6A9C; text-decoration-thickness: 4px; text-underline-offset: 8px">About</a>
+</nav><a href="contact.html" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 10px 20px 13px 20px; border-radius: 8px 8px 24px 24px; background: #2433F5; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">Start a project</a></div></header>
+<main id="main">
+<section style="background: #FFB9D2; padding: clamp(48px, 6vw, 92px) max(5vw, 20px) 0"><div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 48px 72px"><div style="flex: 1.3 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 28px; padding-bottom: clamp(16px, 7vw, 100px)"><h1 style="font-weight: 800; font-stretch: 125%; letter-spacing: -0.03em; line-height: 1; text-wrap: balance; margin: 0; font-size: clamp(42px, 7.4vw, 108px); line-height: 0.96; color: #0E1440; ">Hi, I’m Grant.</h1><p style="margin: 0; font-size: 22px; line-height: 1.55; color: #0E1440; max-width: 62ch; ">I’m a teacher, a coach and a designer. All three come down to the same thing: understanding people well enough that what you make for them just makes sense.</p><p style="margin: 0; font-size: 19px; line-height: 1.55; color: #0E1440; max-width: 62ch; ">Mood Labs is where that turns into brands, websites and signage for businesses getting ready for whatever comes next.</p></div><div style="flex: 1 1 340px; max-width: 520px"><img src="assets/img/grant-portrait.jpg" alt="Grant Shieh, founder of Mood Labs, smiling by a snowy river in winter gear" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 42% 22%; border-radius: 999px 999px 0 0"></div></div></section>
+<section style="background: #FFFFFF; padding: clamp(56px, 6vw, 104px) max(5vw, 20px); "><div style="max-width: 1280px; margin: 0 auto"><div style="display: flex; flex-direction: column; gap: 44px; min-width: 0; "><h2 style="font-weight: 800; font-stretch: 125%; letter-spacing: -0.03em; line-height: 1; text-wrap: balance; margin: 0; font-size: clamp(32px, 4.7vw, 66px); color: #0E1440; ">What I bring to the table</h2><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(28px, 3.4vw, 52px); "><div style="display: flex; flex-direction: column; gap: 10px; min-width: 0; border-top: 8px solid #FF6A9C; padding-top: 22px"><h3 style="margin: 0; font-weight: 800; font-stretch: 115%; letter-spacing: -0.015em; line-height: 1.15; font-size: 24px; color: #0E1440">A teacher’s eye for clarity</h3><p style="margin: 0; font-size: 18px; line-height: 1.55; color: #3A4170; max-width: 62ch; ">I teach middle school social studies. If a 12-year-old can’t follow it, it isn’t clear yet. That’s the bar for every logo, menu and homepage.</p></div><div style="display: flex; flex-direction: column; gap: 10px; min-width: 0; border-top: 8px solid #FF6A9C; padding-top: 22px"><h3 style="margin: 0; font-weight: 800; font-stretch: 115%; letter-spacing: -0.015em; line-height: 1.15; font-size: 24px; color: #0E1440">A coach’s read on people</h3><p style="margin: 0; font-size: 18px; line-height: 1.55; color: #3A4170; max-width: 62ch; ">Six years coaching high school volleyball taught me to read a room fast and give cues people can act on in the moment.</p></div><div style="display: flex; flex-direction: column; gap: 10px; min-width: 0; border-top: 8px solid #FF6A9C; padding-top: 22px"><h3 style="margin: 0; font-weight: 800; font-stretch: 115%; letter-spacing: -0.015em; line-height: 1.15; font-size: 24px; color: #0E1440">A designer’s toolkit</h3><p style="margin: 0; font-size: 18px; line-height: 1.55; color: #3A4170; max-width: 62ch; ">Websites, brand systems, print and video, so every piece of your brand comes from the same hands.</p></div></div></div></div></section>
+<section style="background: #2433F5; padding: clamp(56px, 6vw, 104px) max(5vw, 20px); "><div style="max-width: 1280px; margin: 0 auto"><div style="display: flex; flex-direction: column; gap: 44px; min-width: 0; "><h2 style="font-weight: 800; font-stretch: 125%; letter-spacing: -0.03em; line-height: 1; text-wrap: balance; margin: 0; font-size: clamp(32px, 4.7vw, 66px); color: #FFFFFF; ">How I work</h2><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 36px 64px; "><div style="display: flex; flex-direction: column; gap: 8px; min-width: 0; "><h3 style="margin: 0; font-weight: 800; font-stretch: 115%; letter-spacing: -0.015em; line-height: 1.15; font-size: 24px; color: #FFFFFF">Audience first</h3><p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E6E9FF; max-width: 62ch; ">Every decision starts with who you’re trying to reach, not what’s trendy.</p></div><div style="display: flex; flex-direction: column; gap: 8px; min-width: 0; "><h3 style="margin: 0; font-weight: 800; font-stretch: 115%; letter-spacing: -0.015em; line-height: 1.15; font-size: 24px; color: #FFFFFF">Show, don’t pitch</h3><p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E6E9FF; max-width: 62ch; ">You see a real proof before you commit, not a mood board and a promise.</p></div><div style="display: flex; flex-direction: column; gap: 8px; min-width: 0; "><h3 style="margin: 0; font-weight: 800; font-stretch: 115%; letter-spacing: -0.015em; line-height: 1.15; font-size: 24px; color: #FFFFFF">Plain language</h3><p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E6E9FF; max-width: 62ch; ">No jargon. You’ll always know what’s happening and why.</p></div><div style="display: flex; flex-direction: column; gap: 8px; min-width: 0; "><h3 style="margin: 0; font-weight: 800; font-stretch: 115%; letter-spacing: -0.015em; line-height: 1.15; font-size: 24px; color: #FFFFFF">Built for you to run</h3><p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E6E9FF; max-width: 62ch; ">Sites and templates you can update yourself, long after handoff.</p></div></div></div></div></section>
+<section style="background: #E6E9FF; padding: clamp(44px, 5vw, 72px) max(5vw, 20px); "><div style="max-width: 1280px; margin: 0 auto"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: clamp(28px, 3.4vw, 52px); "><div style="display: flex; flex-direction: column; gap: 6px; min-width: 0; "><span style="font-size: 17px; color: #3A4170">Based</span><h3 style="margin: 0; font-weight: 800; font-stretch: 115%; letter-spacing: -0.015em; line-height: 1.15; font-size: 26px; color: #0E1440">Near King of Prussia, PA</h3></div><div style="display: flex; flex-direction: column; gap: 6px; min-width: 0; "><span style="font-size: 17px; color: #3A4170">Works with</span><h3 style="margin: 0; font-weight: 800; font-stretch: 115%; letter-spacing: -0.015em; line-height: 1.15; font-size: 26px; color: #0E1440">Clients anywhere, remotely</h3></div><div style="display: flex; flex-direction: column; gap: 6px; min-width: 0; "><span style="font-size: 17px; color: #3A4170">Off the clock</span><h3 style="margin: 0; font-weight: 800; font-stretch: 115%; letter-spacing: -0.015em; line-height: 1.15; font-size: 26px; color: #0E1440">Skiing, beach volleyball, cooking</h3></div></div></div></section>
+<section style="background: #FFFFFF; padding: clamp(56px, 6vw, 104px) max(5vw, 20px); "><div style="max-width: 1280px; margin: 0 auto"><div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 36px"><h2 style="font-weight: 800; font-stretch: 125%; letter-spacing: -0.03em; line-height: 1; text-wrap: balance; margin: 0; font-size: clamp(32px, 4.7vw, 66px); color: #0E1440; max-width: 14ch">Tell me who you’re trying to reach.</h2><a href="contact.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; box-sizing: border-box; padding: 14px 30px 18px 30px; border-radius: 10px 10px 30px 30px; background: #2433F5; color: #FFFFFF; font-weight: 700; font-size: 18px; text-decoration: none">Get in touch</a></div></div></section>
+</main>
+<footer style="font-family: Archivo, Arial, sans-serif; background: #0E1440; color: #FFFFFF; padding: clamp(56px, 6vw, 88px) max(5vw, 20px) 36px"><div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 44px 72px">
+<div style="flex: 2 1 340px; display: flex; flex-direction: column; gap: 22px"><svg role="img" aria-label="Mood Labs" width="270.0" height="30.1" viewBox="0 -736 6789 758" style="display: block; flex: none; "><polygon fill="#FF6A9C" points="148,0 312,0 452,-700 288,-700"/><polygon fill="#FF6A9C" points="430,0 594,0 734,-700 570,-700"/><polygon fill="#FF6A9C" points="30,-149 772,-149 800,-292 58,-292"/><polygon fill="#FF6A9C" points="82,-408 824,-408 852,-551 110,-551"/><g transform="translate(874 0)"><path fill="#FFFFFF" d="M63.0 0.0V-528.0H228.0L242.0 -441.0H251.0Q278.0 -477.0 313.0 -498.0Q348.0 -520.0 388.0 -530.0Q429.0 -540.0 469.0 -540.0Q544.0 -540.0 594.0 -515.0Q644.0 -490.0 669.0 -441.0H679.0Q705.0 -477.0 740.0 -498.0Q776.0 -520.0 816.0 -530.0Q857.0 -540.0 897.0 -540.0Q973.0 -540.0 1023.0 -515.0Q1073.0 -490.0 1098.0 -440.0Q1123.0 -390.0 1123.0 -315.0V0.0H918.0V-289.0Q918.0 -313.0 912.0 -332.0Q906.0 -352.0 894.0 -366.0Q881.0 -379.0 862.0 -386.0Q844.0 -393.0 820.0 -393.0Q785.0 -393.0 756.0 -378.0Q728.0 -362.0 712.0 -335.0Q698.2 -313.1 695.6 -286.0H695.0C695.0 -229.7 649.3 -184.0 593.0 -184.0C536.7 -184.0 491.0 -229.7 491.0 -286.0V-289.0Q491.0 -313.0 484.0 -332.0Q478.0 -352.0 466.0 -366.0Q453.0 -379.0 434.0 -386.0Q416.0 -393.0 392.0 -393.0Q357.0 -393.0 328.0 -378.0Q300.0 -362.0 284.0 -335.0Q267.0 -308.0 267.0 -273.0V0.0Z"/><path fill="#FF6A9C" d="M329.0 -150.0H856.0Q878.0 -150.0 878.0 -128.0C878.0 -57.0 750.2 0.0 592.5 0.0C434.8 0.0 307.0 -57.0 307.0 -128.0Q307.0 -150.0 329.0 -150.0Z"/></g><path fill="#FFFFFF" d="M2442 12Q2335 12 2254 -18Q2173 -49 2128 -110Q2083 -171 2083 -264Q2083 -357 2128 -418Q2173 -480 2254 -510Q2335 -540 2442 -540Q2549 -540 2630 -510Q2710 -480 2755 -418Q2800 -357 2800 -264Q2800 -171 2755 -110Q2710 -49 2630 -18Q2549 12 2442 12ZM2442 -121Q2492 -121 2525 -138Q2558 -156 2574 -186Q2589 -216 2589 -254V-274Q2589 -312 2574 -342Q2558 -372 2525 -390Q2492 -407 2442 -407Q2391 -407 2358 -390Q2326 -372 2310 -342Q2294 -312 2294 -274V-254Q2294 -216 2310 -186Q2326 -156 2358 -138Q2391 -121 2442 -121ZM3223 12Q3116 12 3035 -18Q2954 -49 2909 -110Q2864 -171 2864 -264Q2864 -357 2909 -418Q2954 -480 3035 -510Q3116 -540 3223 -540Q3330 -540 3410 -510Q3491 -480 3536 -418Q3581 -357 3581 -264Q3581 -171 3536 -110Q3491 -49 3410 -18Q3330 12 3223 12ZM3223 -121Q3273 -121 3306 -138Q3339 -156 3354 -186Q3370 -216 3370 -254V-274Q3370 -312 3354 -342Q3339 -372 3306 -390Q3273 -407 3223 -407Q3172 -407 3140 -390Q3107 -372 3091 -342Q3075 -312 3075 -274V-254Q3075 -216 3091 -186Q3107 -156 3140 -138Q3172 -121 3223 -121ZM3925 12Q3846 12 3782 -18Q3719 -47 3682 -108Q3645 -169 3645 -264Q3645 -359 3682 -420Q3719 -481 3782 -510Q3844 -540 3923 -540Q3955 -540 3990 -533Q4025 -526 4057 -510Q4089 -494 4111 -468H4119V-725H4323V0H4158L4142 -82H4133Q4093 -29 4039 -8Q3985 12 3925 12ZM3986 -135Q4032 -135 4062 -152Q4092 -168 4106 -196Q4120 -225 4120 -261V-267Q4120 -294 4112 -317Q4104 -340 4088 -356Q4071 -373 4046 -383Q4020 -393 3986 -393Q3941 -393 3912 -377Q3882 -361 3868 -334Q3853 -307 3853 -273V-255Q3853 -221 3868 -194Q3882 -166 3912 -150Q3941 -135 3986 -135Z"/><path fill="#FFFFFF" d="M4598 0V-724H4701V0ZM5037 12Q4992 12 4953 4Q4914 -3 4884 -20Q4854 -38 4838 -67Q4821 -96 4821 -138Q4821 -203 4857 -238Q4893 -274 4958 -290Q5022 -306 5108 -310Q5193 -313 5291 -313V-343Q5291 -386 5274 -411Q5257 -436 5219 -446Q5181 -456 5115 -456Q5061 -456 5024 -447Q4986 -438 4967 -422Q4948 -406 4948 -385V-368H4846Q4845 -372 4844 -376Q4844 -381 4844 -387Q4844 -434 4876 -468Q4907 -502 4970 -520Q5033 -539 5127 -539Q5215 -539 5274 -522Q5334 -505 5364 -466Q5395 -426 5395 -359V-110Q5395 -90 5402 -80Q5410 -71 5429 -71H5479V-3Q5465 2 5442 6Q5419 11 5396 11Q5356 11 5336 -1Q5315 -13 5307 -34Q5299 -54 5297 -79H5289Q5261 -50 5221 -30Q5181 -9 5134 2Q5086 12 5037 12ZM5058 -71Q5097 -71 5138 -80Q5179 -90 5214 -107Q5249 -124 5270 -148Q5291 -173 5291 -203V-242Q5169 -242 5088 -234Q5007 -227 4966 -206Q4926 -184 4926 -141Q4926 -113 4946 -98Q4965 -83 4996 -77Q5026 -71 5058 -71ZM5854 12Q5787 12 5734 -10Q5682 -33 5647 -84H5640L5630 0H5547V-724H5650V-454H5657Q5679 -482 5710 -500Q5741 -519 5780 -529Q5818 -539 5862 -539Q5942 -539 6000 -508Q6057 -477 6088 -416Q6119 -355 6119 -263Q6119 -172 6087 -110Q6055 -49 5996 -18Q5937 12 5854 12ZM5832 -76Q5886 -76 5926 -95Q5967 -114 5990 -154Q6012 -193 6012 -255V-272Q6012 -334 5990 -373Q5968 -412 5928 -431Q5889 -450 5835 -450Q5794 -450 5760 -439Q5726 -428 5701 -406Q5676 -385 5663 -350Q5650 -316 5650 -269V-257Q5650 -194 5673 -154Q5696 -115 5737 -96Q5778 -76 5832 -76ZM6480 12Q6422 12 6372 2Q6322 -7 6285 -26Q6248 -45 6227 -74Q6206 -104 6206 -145Q6206 -150 6206 -155Q6207 -160 6208 -164H6314Q6314 -162 6314 -158Q6313 -155 6313 -152Q6313 -119 6338 -100Q6363 -81 6402 -74Q6440 -67 6482 -67Q6526 -67 6564 -74Q6602 -80 6626 -96Q6649 -113 6649 -143Q6649 -176 6626 -192Q6603 -207 6558 -215Q6514 -223 6452 -232Q6401 -239 6360 -250Q6319 -261 6289 -278Q6259 -295 6244 -322Q6228 -348 6228 -387Q6228 -424 6244 -452Q6261 -481 6294 -500Q6326 -519 6375 -529Q6424 -539 6490 -539Q6548 -539 6594 -528Q6639 -518 6672 -498Q6704 -479 6722 -452Q6739 -424 6739 -391Q6739 -387 6739 -384Q6739 -381 6738 -376H6632V-380Q6632 -412 6612 -429Q6591 -446 6559 -453Q6527 -460 6489 -460Q6469 -460 6442 -458Q6415 -456 6390 -450Q6365 -443 6349 -430Q6333 -418 6333 -396Q6333 -369 6358 -354Q6383 -340 6424 -333Q6464 -326 6510 -319Q6559 -312 6604 -303Q6648 -294 6682 -278Q6715 -261 6734 -232Q6754 -204 6754 -156Q6754 -110 6736 -78Q6718 -46 6683 -26Q6648 -6 6597 3Q6546 12 6480 12Z"/></svg><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #C9D1FF; max-width: 40ch">Brand and web design for businesses in a world that keeps changing. Based near King of Prussia, PA. Clients anywhere.</p></div>
+<nav aria-label="Footer" style="flex: 1 1 220px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 28px; align-content: start"><a href="./" style="display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; text-decoration: none; font-size: 17px">Home</a><a href="process.html" style="display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; text-decoration: none; font-size: 17px">Process</a><a href="work.html" style="display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; text-decoration: none; font-size: 17px">Work</a><a href="about.html" style="display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; text-decoration: none; font-size: 17px">About</a><a href="services.html" style="display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; text-decoration: none; font-size: 17px">Services</a><a href="contact.html" style="display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; text-decoration: none; font-size: 17px">Contact</a></nav>
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 2px"><a href="mailto:intuitive.design.studio@outlook.com" style="display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; text-decoration: none; font-size: 17px">intuitive.design.studio@outlook.com</a><a href="https://www.instagram.com/intuitivedesignstudio/" style="display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; text-decoration: none; font-size: 17px">@intuitivedesignstudio</a></div>
 </div>
-
-<div class="hdr-space" aria-hidden="true"></div>
-<header style="position: relative; max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-family: Inter, system-ui, sans-serif; color: #1D1C22">
-<a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 12px; color: #1D1C22">
-<svg width="44" height="44" viewBox="0 0 50 50" aria-hidden="true" style="display: block; flex: 0 0 auto"><rect x="2.5" y="2.5" width="45" height="45" rx="13" fill="none" stroke="#1D1C22" stroke-width="3.5"/><g transform="translate(25 25) scale(1.22) translate(-20 -19.75)"><g stroke="#1D1C22" stroke-width="3" stroke-linecap="round"><path d="M20 9 V13"/><path d="M12.5 11.5 L15 14.5"/><path d="M27.5 11.5 L25 14.5"/></g><circle cx="20" cy="24" r="6.5" fill="#5146E5"/></g></svg>
-<span style="font-family: Outfit, sans-serif; font-weight: 600; font-size: 26px; letter-spacing: -0.02em">Intuitive Designs</span>
-</a>
-<nav class="nav-desk" aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 30px; font-size: 15px; font-weight: 500">
-<a href="work.html" style="text-decoration: none; color: #1D1C22">Work</a>
-<a href="process.html" style="text-decoration: none; color: #1D1C22">Process</a>
-<a href="services.html" style="text-decoration: none; color: #1D1C22">Services</a>
-<a href="about.html" aria-current="page" style="text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; color: #5146E5; font-weight: 600">About</a>
-<a href="contact.html" style="text-decoration: none; background: #5146E5; color: #FFFFFF; padding: 12px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Let's talk</a>
-</nav>
-<details class="nav-mob"><summary aria-label="Open menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></summary><nav class="nav-panel" aria-label="Main"><a href="index.html">Home</a><a href="work.html">Work</a><a href="process.html">Process</a><a href="services.html">Services</a><a href="about.html" aria-current="page">About</a><a class="nav-cta" href="contact.html">Let's talk</a></nav></details>
-</header>
-<section style="position: relative; max-width: 1200px; margin: 0 auto; padding: 72px 32px 112px; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center">
-<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<p style="font-size: 15px; font-weight: 500; color: #5E5C66">About</p>
-<h1 style="font-family: Outfit, sans-serif; font-weight: 600; font-size: 84px; line-height: 1; letter-spacing: -0.045em">Hi, I'm <span style="color: #5146E5">Grant.</span></h1>
-<p style="line-height: 1.55; font-size: 21px; color: #2A2930; text-shadow: 0 0 1px #FBFAF7, 0 0 6px #FBFAF7, 0 0 12px #FBFAF7">I'm a teacher, a coach and a designer. All three come down to the same thing: understanding people well enough that what you make for them just makes sense.</p>
-<p style="color: #45434D">Intuitive Designs is where that turns into brands, websites and signage for businesses getting ready for whatever comes next.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; border-top: 1px solid #3A4480; padding-top: 22px; font-size: 15px; color: #C9D1FF"><span>© 2026 Grant Shieh · Mood Labs</span><span>You bring the vision. I bring it to life.</span></div>
+</div></footer>
 </div>
-<img loading="lazy" src="assets/img/grant-portrait.jpg" alt="Grant Shieh, founder of Intuitive Designs, smiling by a snowy river in winter gear" style="flex: 1 1 340px; min-width: 0; width: 100%; max-width: 440px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; border-radius: 28px; display: block">
-</section>
-</div>
-
-<section aria-label="What I bring" style="max-width: 1200px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 48px">
-<h2 style="font-family: Outfit, sans-serif; font-weight: 600; font-size: 56px; line-height: 1.04; letter-spacing: -0.04em">What I bring to the table</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E4EC; border-radius: 24px; padding: 34px; display: flex; flex-direction: column; gap: 14px">
-<span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 50%; background: #5146E5"></span>
-<h3 style="font-family: Outfit, sans-serif; font-weight: 600; font-size: 26px; letter-spacing: -0.02em">A teacher's eye for clarity</h3>
-<p style="font-size: 16px; color: #5E5C66">I teach middle school social studies. If a 12-year-old can't follow it, it isn't clear yet — that's the bar for every logo, menu and homepage.</p></div>
-<div style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E4EC; border-radius: 24px; padding: 34px; display: flex; flex-direction: column; gap: 14px">
-<span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 50%; background: #5146E5"></span>
-<h3 style="font-family: Outfit, sans-serif; font-weight: 600; font-size: 26px; letter-spacing: -0.02em">A coach's read on people</h3>
-<p style="font-size: 16px; color: #5E5C66">Six years coaching high school volleyball taught me to read a room fast and give cues people can act on in the moment.</p></div>
-<div style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E4EC; border-radius: 24px; padding: 34px; display: flex; flex-direction: column; gap: 14px">
-<span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 50%; background: #5146E5"></span>
-<h3 style="font-family: Outfit, sans-serif; font-weight: 600; font-size: 26px; letter-spacing: -0.02em">A designer's toolkit</h3>
-<p style="font-size: 16px; color: #5E5C66">Websites, brand systems, print and video, backed by an M.Ed. in Learning, Design and Technology at Penn State.</p></div>
-</div>
-</section>
-
-<section aria-label="How I work" style="position: relative; overflow: hidden; background: #1D1C22; color: #FBFAF7">
-<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
-<div class="drift" style="position: absolute; width: 560px; height: 560px; left: -160px; top: -240px; border-radius: 50%; background: #5146E5; opacity: 0.45; filter: blur(110px)"></div>
-<div style="position: absolute; inset: 0; background-image: radial-gradient(#FBFAF7 1.2px, transparent 1.6px); background-size: 26px 26px; opacity: 0.07"></div>
-</div>
-<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 112px 32px; display: flex; flex-wrap: wrap; gap: 40px 80px">
-<h2 style="flex: 1 1 340px; font-family: Outfit, sans-serif; font-weight: 600; font-size: 56px; line-height: 1.04; letter-spacing: -0.04em">How I work</h2>
-<div style="flex: 1 1 600px; min-width: 0; display: flex; flex-wrap: wrap; gap: 36px 40px">
-<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><h3 style="font-family: Outfit, sans-serif; font-weight: 600; font-size: 24px">Audience first</h3><p style="font-size: 16px; color: #CFCDD8">Every decision starts with who you're trying to reach, not what's trendy.</p></div>
-<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><h3 style="font-family: Outfit, sans-serif; font-weight: 600; font-size: 24px">Show, don't pitch</h3><p style="font-size: 16px; color: #CFCDD8">You see a real proof before you commit, not a mood board and a promise.</p></div>
-<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><h3 style="font-family: Outfit, sans-serif; font-weight: 600; font-size: 24px">Plain language</h3><p style="font-size: 16px; color: #CFCDD8">No jargon. You'll always know what's happening and why.</p></div>
-<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><h3 style="font-family: Outfit, sans-serif; font-weight: 600; font-size: 24px">Built for you to run</h3><p style="font-size: 16px; color: #CFCDD8">Sites and templates you can update yourself, long after handoff.</p></div>
-</div>
-</div>
-</section>
-
-<section aria-label="Quick facts" style="max-width: 1200px; margin: 0 auto; padding: 112px 32px 0">
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div style="flex: 1 1 240px; min-width: 0; border-top: 2px solid #1D1C22; padding-top: 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 14px; color: rgb(94, 92, 102)">Based</span><span style="font-family: Outfit, sans-serif; font-size: 22px; font-weight: 600">Near King of Prussia, PA</span></div>
-<div style="flex: 1 1 240px; min-width: 0; border-top: 2px solid #1D1C22; padding-top: 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 14px; color: #5E5C66">Works with</span><span style="font-family: Outfit, sans-serif; font-size: 22px; font-weight: 600">Clients anywhere, remotely</span></div>
-<div style="flex: 1 1 240px; min-width: 0; border-top: 2px solid #1D1C22; padding-top: 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 14px; color: #5E5C66">Studying</span><span style="font-family: Outfit, sans-serif; font-size: 22px; font-weight: 600">M.Ed., Penn State</span></div>
-<div style="flex: 1 1 240px; min-width: 0; border-top: 2px solid #1D1C22; padding-top: 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 14px; color: #5E5C66">Off the clock</span><span style="font-family: Outfit, sans-serif; font-size: 22px; font-weight: 600">Skiing, beach volleyball, cooking</span></div>
-</div>
-</section>
-
-<section aria-label="Start a project" style="max-width: 1200px; margin: 0 auto; padding: 112px 32px 96px">
-<div style="position: relative; overflow: hidden; background: #5146E5; color: #FFFFFF; border-radius: 32px; padding: 72px 56px; display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: center; justify-content: space-between">
-<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
-<div class="drift" style="position: absolute; width: 460px; height: 460px; right: -100px; top: -200px; border-radius: 50%; background: #FF8FB1; opacity: 0.45; filter: blur(90px)"></div>
-<div style="position: absolute; inset: 0; background-image: radial-gradient(#FFFFFF 1.2px, transparent 1.6px); background-size: 26px 26px; opacity: 0.12"></div>
-</div>
-<h2 style="position: relative; flex: 1 1 520px; font-family: Outfit, sans-serif; font-weight: 600; font-size: 52px; line-height: 1.04; letter-spacing: -0.04em">Tell me who you're trying to reach.</h2>
-<a href="contact.html" style="position: relative; text-decoration: none; background: #FFFFFF; color: #1D1C22; font-weight: 600; font-size: 18px; padding: 18px 32px; border-radius: 999px">Get in touch</a>
-</div>
-</section>
-
-<footer style="background: #1D1C22; color: #C9C7D1; font-family: Inter, system-ui, sans-serif; font-size: 15px; line-height: 1.6">
-<div style="max-width: 1200px; margin: 0 auto; padding: 64px 32px 40px; display: flex; flex-wrap: wrap; gap: 40px 64px; justify-content: space-between">
-<div style="flex: 1 1 320px; max-width: 380px; display: flex; flex-direction: column; gap: 16px">
-<span style="display: flex; align-items: center; gap: 12px; color: #FBFAF7; font-family: Outfit, sans-serif; font-weight: 600; font-size: 22px"><svg width="36" height="36" viewBox="0 0 50 50" aria-hidden="true" style="display: block; flex: 0 0 auto"><rect x="2.5" y="2.5" width="45" height="45" rx="13" fill="none" stroke="#FBFAF7" stroke-width="3.5"/><g transform="translate(25 25) scale(1.22) translate(-20 -19.75)"><g stroke="#FBFAF7" stroke-width="3" stroke-linecap="round"><path d="M20 9 V13"/><path d="M12.5 11.5 L15 14.5"/><path d="M27.5 11.5 L25 14.5"/></g><circle cx="20" cy="24" r="6.5" fill="#5146E5"/></g></svg>Intuitive Designs</span>
-<p style="margin: 0">Brand &amp; web design for businesses in a world that keeps changing. Based near King of Prussia, PA. Clients anywhere.</p>
-</div>
-<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 40px 64px">
-<div style="display: flex; flex-direction: column; gap: 10px">
-<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9A98A3">Studio</span>
-<a href="index.html" style="color: #FBFAF7; text-decoration: none">Home</a>
-<a href="work.html" style="color: #FBFAF7; text-decoration: none">Work</a>
-<a href="about.html" style="color: #FBFAF7; text-decoration: none">About</a>
-</div>
-<div style="display: flex; flex-direction: column; gap: 10px">
-<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9A98A3">Working together</span>
-<a href="services.html" style="color: #FBFAF7; text-decoration: none">Services</a>
-<a href="process.html" style="color: #FBFAF7; text-decoration: none">Process</a>
-<a href="contact.html" style="color: #FBFAF7; text-decoration: none">Contact</a>
-</div>
-<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(154, 152, 163)">Say hello</span><a href="mailto:intuitive.design.studio@outlook.com" style="color: rgb(251, 250, 247)">intuitive.design.studio@outlook.com</a><a href="https://www.instagram.com/intuitivedesignstudio/" style="color: rgb(251, 250, 247); text-decoration: none">@intuitivedesignstudio</a></div>
-</nav>
-</div>
-<div style="border-top: 1px solid #34323B">
-<div style="max-width: 1200px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 14px; color: #9A98A3">
-<span>© 2026 Grant Shieh · Intuitive Designs</span>
-<span>You bring the vision. I bring it to life.</span>
-</div>
-</div>
-</footer>
-</div>
-<script>(function(){var r=document.documentElement;function f(){r.classList.toggle('scrolled',window.scrollY>8)}f();window.addEventListener('scroll',f,{passive:true});})();document.addEventListener('click',function(e){var d=document.querySelector('.nav-mob');if(d&&d.open&&(!d.contains(e.target)||e.target.closest('.nav-panel a')))d.open=false;});</script>
 </body>
 </html>
